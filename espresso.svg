@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- ブラックホール・エスプレッソ（上から見た小さなカップ） -->
+
+  <defs>
+    <!-- ブラックホール：中心がまっ黒、まわりが茶色く光る -->
+    <radialGradient id="hole" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="35%" stop-color="#050302"/>
+      <stop offset="60%" stop-color="#3a2210"/>
+      <stop offset="85%" stop-color="#8a5a2e"/>
+      <stop offset="100%" stop-color="#4a2c16"/>
+    </radialGradient>
+    <clipPath id="inside">
+      <circle cx="200" cy="200" r="82"/>
+    </clipPath>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="60" r="1.5"/>
+    <circle cx="360" cy="340" r="1.2"/>
+    <circle cx="50" cy="330" r="1.5"/>
+  </g>
+
+  <!-- ソーサー -->
+  <circle cx="200" cy="200" r="150" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- 取っ手 -->
+  <rect x="278" y="186" width="50" height="28" rx="14" fill="#e8e9f3"/>
+  <rect x="292" y="194" width="28" height="12" rx="6" fill="#151c4a"/>
+
+  <!-- 小さなカップ -->
+  <circle cx="200" cy="200" r="96" fill="#e8e9f3" stroke="#f2c94c" stroke-width="3"/>
+
+  <!-- エスプレッソの表面（ブラックホール） -->
+  <circle cx="200" cy="200" r="82" fill="url(#hole)"/>
+
+  <!-- 吸いこまれていく渦（クレマ） -->
+  <g clip-path="url(#inside)" fill="none" stroke-linecap="round">
+    <path d="M200 125 C260 125 280 180 255 215 C235 245 195 245 180 225 C168 208 178 190 195 190"
+          stroke="#d9a066" stroke-width="5" stroke-opacity="0.8"/>
+    <path d="M200 275 C140 275 120 220 145 185 C165 155 205 155 220 175 C232 192 222 210 205 210"
+          stroke="#d9a066" stroke-width="5" stroke-opacity="0.8"/>
+    <path d="M130 160 C150 130 190 120 220 130" stroke="#f2c94c" stroke-width="2" stroke-opacity="0.6"/>
+    <path d="M270 240 C250 270 210 280 180 270" stroke="#f2c94c" stroke-width="2" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- 吸いこまれる星の粒 -->
+  <g fill="#f2c94c">
+    <circle cx="150" cy="140" r="2.5"/>
+    <circle cx="258" cy="262" r="2.5"/>
+    <circle cx="265" cy="150" r="1.8"/>
+    <circle cx="140" cy="250" r="1.8"/>
+  </g>
+</svg>

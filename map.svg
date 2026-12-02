@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="'Yu Mincho', 'Hiragino Mincho ProN', serif">
+  <!-- 星屑珈琲店 周辺のイラスト地図（架空） -->
+
+  <!-- 背景 -->
+  <rect width="640" height="400" fill="#151c4a"/>
+
+  <!-- 背景の小さな星 -->
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="40" cy="30" r="1"/>
+    <circle cx="120" cy="90" r="1.2"/>
+    <circle cx="300" cy="40" r="1"/>
+    <circle cx="560" cy="80" r="1.2"/>
+    <circle cx="610" cy="300" r="1"/>
+    <circle cx="420" cy="330" r="1"/>
+    <circle cx="70" cy="200" r="1"/>
+    <circle cx="520" cy="220" r="1.2"/>
+  </g>
+
+  <!-- 道路 -->
+  <g fill="#2a3366">
+    <!-- 天の川通り（たて） -->
+    <rect x="188" y="0" width="24" height="350"/>
+    <!-- 1つ目の信号の通り（よこ） -->
+    <rect x="0" y="248" width="640" height="24"/>
+    <!-- 2つ目の信号の通り（よこ・右へ） -->
+    <rect x="188" y="128" width="452" height="24"/>
+  </g>
+
+  <!-- 道の名前 -->
+  <text x="170" y="160" fill="#a9acc9" font-size="13" writing-mode="tb" letter-spacing="3">天の川通り</text>
+
+  <!-- 星見駅 -->
+  <rect x="110" y="350" width="180" height="40" rx="6" fill="#0b1033" stroke="#a9acc9"/>
+  <text x="200" y="377" fill="#e8e9f3" font-size="18" text-anchor="middle" font-weight="bold">星見駅</text>
+  <rect x="180" y="342" width="40" height="14" rx="3" fill="#a9acc9"/>
+  <text x="200" y="353" fill="#0b1033" font-size="11" text-anchor="middle" font-weight="bold">北口</text>
+
+  <!-- 道順（金色の点線） -->
+  <path d="M200 334 L200 140 L420 140" fill="none" stroke="#f2c94c" stroke-width="4"
+        stroke-dasharray="10 8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 矢印の先 -->
+  <path d="M410 132 L424 140 L410 148 Z" fill="#f2c94c"/>
+
+  <!-- 信号 -->
+  <g>
+    <rect x="218" y="276" width="34" height="14" rx="7" fill="#0b1033" stroke="#a9acc9"/>
+    <circle cx="227" cy="283" r="4" fill="#4cd38a"/>
+    <circle cx="243" cy="283" r="4" fill="#e05a5a"/>
+    <text x="260" y="288" fill="#e8e9f3" font-size="13">1つ目の信号</text>
+
+    <rect x="218" y="156" width="34" height="14" rx="7" fill="#0b1033" stroke="#a9acc9"/>
+    <circle cx="227" cy="163" r="4" fill="#4cd38a"/>
+    <circle cx="243" cy="163" r="4" fill="#e05a5a"/>
+    <text x="260" y="168" fill="#e8e9f3" font-size="13">2つ目の信号を右へ</text>
+  </g>
+
+  <!-- 星見ビル（星屑珈琲店） -->
+  <rect x="400" y="52" width="110" height="68" rx="6" fill="#0b1033" stroke="#f2c94c" stroke-width="2"/>
+  <path d="M455 62 l4.7 9.5 10.5 1.5 -7.6 7.4 1.8 10.4 -9.4-4.9 -9.4 4.9 1.8-10.4 -7.6-7.4 10.5-1.5 z" fill="#f2c94c"/>
+  <text x="455" y="104" fill="#f2c94c" font-size="14" text-anchor="middle" font-weight="bold">星屑珈琲店</text>
+  <text x="455" y="40" fill="#e8e9f3" font-size="12" text-anchor="middle">星見ビル 2階</text>
+
+  <!-- そのほかの建物（目印） -->
+  <rect x="40" y="290" width="110" height="40" rx="4" fill="#1e2659"/>
+  <text x="95" y="315" fill="#a9acc9" font-size="12" text-anchor="middle">コンビニ</text>
+  <rect x="40" y="170" width="110" height="50" rx="4" fill="#1e2659"/>
+  <text x="95" y="200" fill="#a9acc9" font-size="12" text-anchor="middle">星見公園</text>
+  <rect x="540" y="170" width="80" height="50" rx="4" fill="#1e2659"/>
+  <text x="580" y="200" fill="#a9acc9" font-size="12" text-anchor="middle">郵便局</text>
+
+  <!-- 方角 -->
+  <g transform="translate(590 50)">
+    <circle r="22" fill="none" stroke="#a9acc9"/>
+    <path d="M0 -16 L6 4 L0 0 L-6 4 Z" fill="#f2c94c"/>
+    <text y="16" fill="#e8e9f3" font-size="11" text-anchor="middle">N</text>
+  </g>
+
+  <!-- 徒歩時間 -->
+  <text x="320" y="385" fill="#f2c94c" font-size="14">北口から徒歩 約5分</text>
+</svg>

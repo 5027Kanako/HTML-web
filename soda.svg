@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- オーロラソーダ（横から見たグラス） -->
+
+  <defs>
+    <!-- ソーダの色：下が青、上に向かって紫、ピンク -->
+    <linearGradient id="aurora" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2f7bff"/>
+      <stop offset="45%" stop-color="#8a5cff"/>
+      <stop offset="85%" stop-color="#ff8ad0"/>
+      <stop offset="100%" stop-color="#ffc4e6"/>
+    </linearGradient>
+    <!-- グラスの中だけに描く -->
+    <clipPath id="glass">
+      <path d="M135 120 L265 120 L250 330 Q248 345 232 345 L168 345 Q152 345 150 330 Z"/>
+    </clipPath>
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="60" r="1.5"/>
+    <circle cx="360" cy="300" r="1.2"/>
+    <circle cx="50" cy="280" r="1.5"/>
+  </g>
+  <!-- 背景のオーロラ -->
+  <path d="M0 110 C80 60 140 130 220 80 S340 50 400 90 L400 130 C330 100 280 140 210 125 S80 110 0 150 Z"
+        fill="#4cd3a0" opacity="0.18"/>
+
+  <!-- コースター -->
+  <ellipse cx="200" cy="350" rx="95" ry="16" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5"/>
+
+  <!-- ソーダの中身 -->
+  <g clip-path="url(#glass)">
+    <rect x="130" y="150" width="140" height="200" fill="url(#aurora)"/>
+    <!-- 氷 -->
+    <rect x="160" y="165" width="40" height="38" rx="6" fill="#ffffff" opacity="0.35" transform="rotate(-12 180 184)"/>
+    <rect x="205" y="185" width="36" height="34" rx="6" fill="#ffffff" opacity="0.3" transform="rotate(10 223 202)"/>
+    <!-- 泡 -->
+    <g fill="#ffffff" opacity="0.7">
+      <circle cx="170" cy="300" r="4"/>
+      <circle cx="185" cy="270" r="3"/>
+      <circle cx="222" cy="290" r="5"/>
+      <circle cx="210" cy="250" r="3"/>
+      <circle cx="235" cy="235" r="2.5"/>
+      <circle cx="165" cy="235" r="2.5"/>
+      <circle cx="195" cy="320" r="3"/>
+    </g>
+  </g>
+
+  <!-- グラスのふち -->
+  <path d="M135 120 L265 120 L250 330 Q248 345 232 345 L168 345 Q152 345 150 330 Z"
+        fill="none" stroke="#e8e9f3" stroke-width="3" stroke-opacity="0.8"/>
+  <!-- グラスの光 -->
+  <path d="M148 140 L160 320" stroke="#ffffff" stroke-width="5" stroke-opacity="0.3" stroke-linecap="round"/>
+
+  <!-- ストロー -->
+  <rect x="225" y="60" width="10" height="200" rx="5" fill="#f2c94c" transform="rotate(12 230 160)"/>
+
+  <!-- グラスの上の星 -->
+  <use href="#star" transform="translate(175 135) scale(1.4)" fill="#f2c94c"/>
+</svg>

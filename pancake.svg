@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 流れ星パンケーキ（横から見たイラスト） -->
+
+  <defs>
+    <!-- パンケーキの焼き色（上がこんがり、下が明るい） -->
+    <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c47a3a"/>
+      <stop offset="35%" stop-color="#e8b57a"/>
+      <stop offset="100%" stop-color="#f3d3a4"/>
+    </linearGradient>
+    <!-- はちみつ -->
+    <linearGradient id="honey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd45a"/>
+      <stop offset="100%" stop-color="#e9a21c"/>
+    </linearGradient>
+    <!-- 流れ星のしっぽ -->
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2c94c" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f2c94c" stop-opacity="0.9"/>
+    </linearGradient>
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="140" r="1.5"/>
+    <circle cx="370" cy="330" r="1.2"/>
+    <circle cx="30" cy="250" r="1.5"/>
+    <circle cx="200" cy="30" r="1"/>
+  </g>
+
+  <!-- 流れ星 -->
+  <path d="M40 110 L150 62 L153 70 Z" fill="url(#tail)"/>
+  <use href="#star" transform="translate(156 64) scale(1.3)" fill="#f2c94c"/>
+
+  <!-- お皿 -->
+  <ellipse cx="200" cy="320" rx="170" ry="40" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5" stroke-width="2"/>
+  <ellipse cx="200" cy="316" rx="130" ry="26" fill="#e8e9f3" opacity="0.12"/>
+
+  <!-- パンケーキ 3枚（下から順に） -->
+  <g stroke="#b06a2e" stroke-width="1.5">
+    <!-- 3枚目（いちばん下） -->
+    <path d="M70 290 Q70 265 200 262 Q330 265 330 290 Q330 314 200 316 Q70 314 70 290 Z" fill="url(#cake)"/>
+    <!-- 2枚目 -->
+    <path d="M78 250 Q78 225 200 222 Q322 225 322 250 Q322 276 200 278 Q78 276 78 250 Z" fill="url(#cake)"/>
+    <!-- 1枚目（いちばん上） -->
+    <path d="M86 210 Q86 185 200 182 Q314 185 314 210 Q314 236 200 238 Q86 236 86 210 Z" fill="url(#cake)"/>
+  </g>
+  <!-- いちばん上の面 -->
+  <ellipse cx="200" cy="196" rx="112" ry="20" fill="#c47a3a"/>
+  <ellipse cx="200" cy="194" rx="96" ry="14" fill="#d38c4a"/>
+
+  <!-- はちみつ（上にかかって、横にたれる） -->
+  <path d="M120 192 Q200 170 280 192 Q284 200 276 204
+           L274 228 Q272 238 266 228 L264 206
+           Q240 210 222 208 L220 252 Q218 264 212 252 L210 208
+           Q170 210 150 206 L148 222 Q146 232 140 222 L138 204
+           Q118 200 120 192 Z"
+        fill="url(#honey)" opacity="0.92"/>
+  <!-- はちみつのつや -->
+  <path d="M150 192 Q190 182 240 188" fill="none" stroke="#fff6d0" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- 星形のバター -->
+  <use href="#star" transform="translate(200 178) scale(2.4)" fill="#fff3b0" stroke="#e9c75a" stroke-width="0.6"/>
+
+  <!-- お皿の上の金色の粉砂糖（星） -->
+  <g fill="#f2c94c">
+    <use href="#star" transform="translate(70 330) scale(0.5)"/>
+    <use href="#star" transform="translate(330 335) scale(0.6)"/>
+    <use href="#star" transform="translate(300 350) scale(0.35)"/>
+  </g>
+</svg>

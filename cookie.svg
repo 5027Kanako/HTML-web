@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 星座のクッキー（星形のクッキーを線でつないだ星座） -->
+
+  <defs>
+    <!-- クッキーの焼き色 -->
+    <radialGradient id="cookie" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f7d79a"/>
+      <stop offset="70%" stop-color="#e0a85a"/>
+      <stop offset="100%" stop-color="#b97a34"/>
+    </radialGradient>
+    <!-- 星形クッキー（ふちが丸い大きめの星） -->
+    <path id="cookieStar" d="M0 -34 L10 -11 L34 -10 L15 5 L22 29 L0 16 L-22 29 L-15 5 L-34 -10 L-10 -11 Z"
+          stroke-linejoin="round"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="360" cy="40" r="1.5"/>
+    <circle cx="370" cy="360" r="1.2"/>
+    <circle cx="30" cy="370" r="1.5"/>
+    <circle cx="200" cy="370" r="1"/>
+  </g>
+
+  <!-- お皿 -->
+  <circle cx="200" cy="200" r="175" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- 星座の線（クッキーをつなぐ） -->
+  <polyline points="105,140 190,105 280,150 250,245 150,270 105,140"
+            fill="none" stroke="#f2c94c" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.8"/>
+  <line x1="190" y1="105" x2="250" y2="245" stroke="#f2c94c" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.8"/>
+
+  <!-- 星形クッキー -->
+  <g fill="url(#cookie)" stroke="#a86a2a" stroke-width="3">
+    <use href="#cookieStar" transform="translate(105 140)"/>
+    <use href="#cookieStar" transform="translate(190 105) scale(0.85)"/>
+    <use href="#cookieStar" transform="translate(280 150) scale(1.1)"/>
+    <use href="#cookieStar" transform="translate(250 245) scale(0.9)"/>
+    <use href="#cookieStar" transform="translate(150 270) scale(1.05)"/>
+  </g>
+
+  <!-- アイシング（白い線と点） -->
+  <g fill="#ffffff">
+    <circle cx="105" cy="140" r="4"/>
+    <circle cx="190" cy="105" r="3.5"/>
+    <circle cx="280" cy="150" r="4.5"/>
+    <circle cx="250" cy="245" r="3.5"/>
+    <circle cx="150" cy="270" r="4"/>
+  </g>
+  <!-- 金色のアラザン -->
+  <g fill="#f2c94c">
+    <circle cx="97" cy="132" r="2"/>
+    <circle cx="288" cy="142" r="2"/>
+    <circle cx="158" cy="262" r="2"/>
+  </g>
+</svg>

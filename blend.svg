@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 星屑ブレンド（上から見たブラックコーヒー） -->
+
+  <defs>
+    <!-- コーヒーの表面：中心が少し明るい焦げ茶 -->
+    <radialGradient id="coffee" cx="45%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#5a3820"/>
+      <stop offset="70%" stop-color="#2e1a0e"/>
+      <stop offset="100%" stop-color="#1a0e07"/>
+    </radialGradient>
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="40" r="1.5"/>
+    <circle cx="370" cy="330" r="1.2"/>
+    <circle cx="30" cy="360" r="1.5"/>
+  </g>
+
+  <!-- ソーサー -->
+  <circle cx="200" cy="205" r="175" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- 取っ手 -->
+  <rect x="300" y="182" width="62" height="36" rx="18" fill="#e8e9f3"/>
+  <rect x="318" y="192" width="34" height="16" rx="8" fill="#151c4a"/>
+
+  <!-- カップ -->
+  <circle cx="190" cy="200" r="128" fill="#e8e9f3" stroke="#f2c94c" stroke-width="3"/>
+
+  <!-- コーヒー -->
+  <circle cx="190" cy="200" r="112" fill="url(#coffee)"/>
+  <!-- 表面のつや -->
+  <path d="M120 150 Q150 110 200 105" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 浮かんでいる金色の星屑 -->
+  <g fill="#f2c94c">
+    <use href="#star" transform="translate(190 200) scale(1.5)"/>
+    <use href="#star" transform="translate(150 235) scale(0.8)"/>
+    <use href="#star" transform="translate(235 165) scale(0.9)"/>
+    <use href="#star" transform="translate(225 250) scale(0.6)"/>
+    <use href="#star" transform="translate(140 170) scale(0.5)"/>
+    <circle cx="170" cy="205" r="2"/>
+    <circle cx="210" cy="225" r="2.5"/>
+    <circle cx="255" cy="205" r="1.8"/>
+    <circle cx="125" cy="205" r="1.5"/>
+    <circle cx="200" cy="150" r="2"/>
+    <circle cx="180" cy="270" r="1.8"/>
+  </g>
+</svg>

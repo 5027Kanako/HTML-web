@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 天の川パフェ（横から見たパフェグラス） -->
+
+  <defs>
+    <!-- グラスの中だけに描く -->
+    <clipPath id="glass">
+      <path d="M130 110 L270 110 Q268 230 222 270 L178 270 Q132 230 130 110 Z"/>
+    </clipPath>
+    <!-- 青いゼリー -->
+    <linearGradient id="jelly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f7bff"/>
+      <stop offset="100%" stop-color="#7a4fff"/>
+    </linearGradient>
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="60" r="1.5"/>
+    <circle cx="360" cy="300" r="1.2"/>
+    <circle cx="50" cy="280" r="1.5"/>
+  </g>
+
+  <!-- コースター -->
+  <ellipse cx="200" cy="355" rx="90" ry="15" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5"/>
+
+  <!-- グラスの脚 -->
+  <rect x="192" y="268" width="16" height="70" fill="#e8e9f3" opacity="0.5"/>
+  <ellipse cx="200" cy="345" rx="50" ry="10" fill="#e8e9f3" opacity="0.5"/>
+
+  <!-- 中身（しま模様） -->
+  <g clip-path="url(#glass)">
+    <rect x="120" y="225" width="160" height="50" fill="url(#jelly)"/>
+    <rect x="120" y="205" width="160" height="22" fill="#fffaf2"/>
+    <rect x="120" y="175" width="160" height="32" fill="url(#jelly)"/>
+    <rect x="120" y="150" width="160" height="27" fill="#fffaf2"/>
+    <rect x="120" y="110" width="160" height="42" fill="#3a5cd8"/>
+    <!-- ゼリーの中の星の粒 -->
+    <g fill="#ffffff">
+      <circle cx="165" cy="240" r="2"/>
+      <circle cx="215" cy="255" r="1.6"/>
+      <circle cx="190" cy="190" r="2"/>
+      <circle cx="235" cy="185" r="1.6"/>
+      <circle cx="160" cy="125" r="1.6"/>
+      <circle cx="230" cy="135" r="2"/>
+    </g>
+  </g>
+
+  <!-- グラスのふち -->
+  <path d="M130 110 L270 110 Q268 230 222 270 L178 270 Q132 230 130 110 Z"
+        fill="none" stroke="#e8e9f3" stroke-width="3" stroke-opacity="0.8"/>
+  <path d="M145 125 Q148 200 175 245" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity="0.3" stroke-linecap="round"/>
+
+  <!-- 上の白いアイス -->
+  <circle cx="200" cy="95" r="45" fill="#fffaf2"/>
+  <circle cx="165" cy="105" r="22" fill="#fffaf2"/>
+  <circle cx="237" cy="105" r="22" fill="#fffaf2"/>
+
+  <!-- 天の川のソース（アイスの上を斜めに横切る） -->
+  <path d="M150 115 Q200 60 250 75" fill="none" stroke="#7a9cff" stroke-width="8" stroke-linecap="round" stroke-opacity="0.8"/>
+
+  <!-- いちばん上の金色の星 -->
+  <use href="#star" transform="translate(200 50) scale(2)" fill="#f2c94c"/>
+  <!-- まわりの小さな星 -->
+  <g fill="#f2c94c">
+    <use href="#star" transform="translate(110 70) scale(0.7)"/>
+    <use href="#star" transform="translate(295 90) scale(0.6)"/>
+  </g>
+  <!-- スプーン -->
+  <rect x="265" y="40" width="8" height="110" rx="4" fill="#f2c94c" transform="rotate(25 269 95)"/>
+</svg>

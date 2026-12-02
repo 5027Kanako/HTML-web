@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 銀河ラテ（上から見たイラスト） -->
+
+  <defs>
+    <!-- ラテの表面：中心が明るく、ふちが濃いコーヒー色 -->
+    <radialGradient id="coffee" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8936a"/>
+      <stop offset="70%" stop-color="#9a6440"/>
+      <stop offset="100%" stop-color="#5e3a22"/>
+    </radialGradient>
+    <!-- 天の川：ミルクの泡のやわらかい白 -->
+    <linearGradient id="milky" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#fffaf2"/>
+      <stop offset="100%" stop-color="#fff6e8" stop-opacity="0.2"/>
+    </linearGradient>
+    <!-- 天の川の色のにじみ（紫と青） -->
+    <linearGradient id="nebula" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7b6cff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#9d8cff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5fb4ff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- ラテの丸の外にはみ出さないようにする -->
+    <clipPath id="cupInside">
+      <circle cx="190" cy="200" r="112"/>
+    </clipPath>
+    <!-- 星の形 -->
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="40" r="1.5"/>
+    <circle cx="370" cy="330" r="1.2"/>
+    <circle cx="30" cy="360" r="1.5"/>
+    <circle cx="200" cy="20" r="1"/>
+    <circle cx="380" cy="190" r="1"/>
+  </g>
+
+  <!-- ソーサー（受け皿） -->
+  <circle cx="200" cy="205" r="175" fill="#151c4a" stroke="#f2c94c" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="200" cy="205" r="150" fill="none" stroke="#f2c94c" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- カップの取っ手 -->
+  <rect x="300" y="182" width="62" height="36" rx="18" fill="#e8e9f3"/>
+  <rect x="318" y="192" width="34" height="16" rx="8" fill="#151c4a"/>
+
+  <!-- カップ -->
+  <circle cx="190" cy="200" r="128" fill="#e8e9f3"/>
+  <circle cx="190" cy="200" r="128" fill="none" stroke="#f2c94c" stroke-width="3"/>
+
+  <!-- ラテの表面 -->
+  <circle cx="190" cy="200" r="112" fill="url(#coffee)"/>
+
+  <!-- 天の川のラテアート -->
+  <g clip-path="url(#cupInside)">
+    <!-- 色のにじみ -->
+    <path d="M60 320 C120 250 150 230 190 200 S270 120 330 70 L350 110 C290 160 250 200 210 230 S120 300 90 345 Z"
+          fill="url(#nebula)"/>
+    <!-- ミルクの帯 -->
+    <path d="M70 315 C125 255 160 225 190 205 S265 135 320 85 L330 105 C275 150 235 195 200 222 S130 280 95 335 Z"
+          fill="url(#milky)"/>
+    <!-- 帯の中の細かいミルクの粒 -->
+    <g fill="#ffffff">
+      <circle cx="150" cy="245" r="2"/>
+      <circle cx="175" cy="222" r="1.5"/>
+      <circle cx="205" cy="205" r="2.2"/>
+      <circle cx="232" cy="178" r="1.5"/>
+      <circle cx="258" cy="152" r="2"/>
+      <circle cx="120" cy="280" r="1.5"/>
+      <circle cx="285" cy="128" r="1.5"/>
+      <circle cx="190" cy="228" r="1.2"/>
+      <circle cx="222" cy="196" r="1.2"/>
+    </g>
+  </g>
+
+  <!-- 金色の星（ラテの上） -->
+  <g fill="#f2c94c">
+    <use href="#star" transform="translate(130 150) scale(1.1)"/>
+    <use href="#star" transform="translate(250 255) scale(0.8)"/>
+    <use href="#star" transform="translate(235 120) scale(0.6)"/>
+    <use href="#star" transform="translate(140 265) scale(0.55)"/>
+  </g>
+  <g fill="#fffaf2">
+    <circle cx="105" cy="200" r="2"/>
+    <circle cx="275" cy="210" r="1.6"/>
+    <circle cx="170" cy="130" r="1.4"/>
+    <circle cx="205" cy="285" r="1.6"/>
+  </g>
+
+  <!-- スプーン -->
+  <g transform="rotate(-35 95 350)">
+    <rect x="40" y="345" width="70" height="8" rx="4" fill="#f2c94c"/>
+    <ellipse cx="122" cy="349" rx="16" ry="10" fill="#f2c94c"/>
+  </g>
+</svg>

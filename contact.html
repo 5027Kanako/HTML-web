@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ / 星屑珈琲店</title>
+<meta name="description" content="星屑珈琲店へのご予約・お問い合わせはこちらから。">
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+
+<body>
+
+<!-- ===== ヘッダー（他のページと同じ） ===== -->
+<header class="site-header">
+<a href="index.html" class="logo">星屑珈琲店</a>
+<nav>
+<ul class="list">
+ <li><a href="index.html">ホーム</a></li>
+ <li><a href="menu.html">メニュー</a></li>
+ <li><a href="about.html">お店について</a></li>
+ <li><a href="access.html">アクセス</a></li>
+ <li><a href="contact.html">お問い合わせ</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<!-- ===== ページのタイトル ===== -->
+<section class="page-title">
+ <h1>お問い合わせ</h1>
+ <p class="text">ご予約やご質問は、下のフォームからお気軽にどうぞ。</p>
+</section>
+
+<!-- ===== お問い合わせフォーム ===== -->
+<section class="section">
+<!--
+  Netlify で公開すると、送信された内容が Netlify の管理画面（Forms）に届きます。
+  ・name="contact"        … フォームの名前（管理画面にこの名前で表示されます）
+  ・data-netlify="true"   … 「このフォームを Netlify で受け取る」という目印
+  ・netlify-honeypot      … いたずら（ロボットによる自動送信）を防ぐための設定
+  ・action="thanks.html"  … 送信したあとに表示するページ
+  ※パソコンでファイルを直接開いたときは、送信しても届きません
+-->
+<form class="form" name="contact" method="post" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+
+ <!-- Netlify がどのフォームか見分けるための、見えない入力欄 -->
+ <input type="hidden" name="form-name" value="contact">
+
+ <!-- ロボットよけの入力欄（人には見えないので、ふつうは空のまま送信されます） -->
+ <p class="hidden-field">
+  <label>この欄は入力しないでください：<input name="bot-field"></label>
+ </p>
+
+ <div class="form-item">
+  <label for="name">お名前<span class="required">必須</span></label>
+  <input type="text" id="name" name="name" placeholder="例）星野 ほのか" required>
+ </div>
+
+ <div class="form-item">
+  <label for="email">メールアドレス<span class="required">必須</span></label>
+  <input type="email" id="email" name="email" placeholder="例）hoshi@example.com" required>
+ </div>
+
+ <div class="form-item">
+  <label for="type">お問い合わせの種類</label>
+  <select id="type" name="type">
+   <option value="reserve">ご予約</option>
+   <option value="question">ご質問</option>
+   <option value="other">その他</option>
+  </select>
+ </div>
+
+ <div class="form-item">
+  <label for="date">ご予約の希望日（ご予約の方のみ）</label>
+  <input type="date" id="date" name="date">
+ </div>
+
+ <div class="form-item">
+  <label for="message">お問い合わせ内容<span class="required">必須</span></label>
+  <textarea id="message" name="message" rows="6" placeholder="ご自由にお書きください" required></textarea>
+ </div>
+
+ <div class="form-item form-check">
+  <input type="checkbox" id="agree" name="agree" required>
+  <label for="agree">入力した内容に間違いがないことを確認しました</label>
+ </div>
+
+ <button type="submit" class="form-button">送信する</button>
+
+</form>
+</section>
+
+</main>
+
+<footer class="footer">
+<p>2026 星屑珈琲店（練習用の架空のお店です。）</p>
+</footer>
+
+</body>
+</html>

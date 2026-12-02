@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 土星のオムライス（上から見たイラスト） -->
+
+  <defs>
+    <!-- たまごの色：中心が明るい黄色 -->
+    <radialGradient id="egg" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#fff2a8"/>
+      <stop offset="60%" stop-color="#f7d04a"/>
+      <stop offset="100%" stop-color="#d9a21c"/>
+    </radialGradient>
+    <path id="star" d="M0 -10 L2.9 -3.1 L10 -3.1 L4.3 1.4 L6.3 8.5 L0 4.3 L-6.3 8.5 L-4.3 1.4 L-10 -3.1 L-2.9 -3.1 Z"/>
+  </defs>
+
+  <!-- 背景（夜空） -->
+  <rect width="400" height="400" fill="#0b1033"/>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="40" cy="50" r="1.2"/>
+    <circle cx="350" cy="40" r="1.5"/>
+    <circle cx="370" cy="350" r="1.2"/>
+    <circle cx="30" cy="360" r="1.5"/>
+  </g>
+
+  <!-- お皿 -->
+  <circle cx="200" cy="200" r="175" fill="#e8e9f3"/>
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#f2c94c" stroke-width="3"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#151c4a" stroke-opacity="0.15" stroke-width="2"/>
+
+  <!-- 土星の輪（うしろ側）：ケチャップ -->
+  <ellipse cx="200" cy="200" rx="160" ry="44" fill="none" stroke="#c8302a" stroke-width="14"
+           transform="rotate(-20 200 200)"/>
+
+  <!-- オムライス本体（丸い惑星） -->
+  <circle cx="200" cy="200" r="95" fill="url(#egg)"/>
+  <!-- 土星のしま模様 -->
+  <g fill="none" stroke="#e0b030" stroke-width="5" stroke-opacity="0.6" stroke-linecap="round">
+    <path d="M115 175 Q200 150 285 175"/>
+    <path d="M108 215 Q200 195 292 215"/>
+    <path d="M125 250 Q200 235 275 250"/>
+  </g>
+  <!-- つや -->
+  <ellipse cx="165" cy="150" rx="28" ry="14" fill="#ffffff" opacity="0.4" transform="rotate(-25 165 150)"/>
+
+  <!-- 土星の輪（手前側）：上半分を隠さないように下の弧だけ描く -->
+  <path d="M42 255 A160 44 -20 0 0 358 145" fill="none" stroke="#c8302a" stroke-width="14"
+        transform="rotate(0)"/>
+  <path d="M42 255 A160 44 -20 0 0 358 145" fill="none" stroke="#ff6a55" stroke-width="4" stroke-opacity="0.7"/>
+
+  <!-- パセリ -->
+  <g fill="#3fae5c">
+    <circle cx="300" cy="300" r="7"/>
+    <circle cx="310" cy="292" r="6"/>
+    <circle cx="292" cy="290" r="5"/>
+  </g>
+
+  <!-- 金色の星 -->
+  <g fill="#f2c94c">
+    <use href="#star" transform="translate(95 100) scale(0.9)"/>
+    <use href="#star" transform="translate(310 110) scale(0.6)"/>
+  </g>
+</svg>
